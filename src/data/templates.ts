@@ -1,0 +1,116 @@
+import { FormTemplate } from '../types';
+
+export const FORM_TEMPLATES: FormTemplate[] = [
+  {
+    id: 'tpl-class-reflection',
+    name: '수업 성찰 자기평가서',
+    category: '수업 성찰',
+    subject: '공통 교과',
+    description: '단원 학습을 마친 뒤 핵심 개념 이해도와 수업 참여 태도, 다음 학습 다짐을 돌아보는 기본 양식입니다.',
+    questions: [
+      {
+        title: '이번 단원에서 가장 기억에 남는 핵심 개념과 그 이유를 서술해 주세요.',
+        description: '수업 시간에 배운 용어나 사례를 하나 이상 포함해 구체적으로 작성해 주세요.',
+        inputType: 'long',
+        required: true,
+        minLength: 40,
+        placeholder: '예) 토론 수업에서 타당한 근거를 제시하는 방법을 배웠습니다...',
+      },
+      {
+        title: '수업에 적극적으로 참여했던 구체적인 순간(질문, 발표, 메모 등)을 적어 주세요.',
+        inputType: 'long',
+        required: true,
+        minLength: 35,
+        placeholder: '예) 모둠 활동에서 자료를 정리하고 발표를 맡아...',
+      },
+      {
+        title: '학습 과정에서 가장 어려웠던 점과 이를 해결하기 위해 기울인 노력은 무엇인가요?',
+        inputType: 'long',
+        required: true,
+        minLength: 35,
+        placeholder: '예) 처음에는 지문 분석이 어려웠지만 복습 노트를 만들어...',
+      },
+      {
+        title: '다음 단원 수업에서 실천하고 싶은 나만의 학습 다짐을 한두 문장으로 적어 주세요.',
+        inputType: 'short',
+        required: true,
+        minLength: 20,
+        placeholder: '예) 매 수업 후 5분간 핵심 내용을 요약하며 복습하겠습니다.',
+      },
+    ],
+  },
+  {
+    id: 'tpl-performance-eval',
+    name: '수행평가 자기평가서',
+    category: '수행평가',
+    subject: '탐구·발표',
+    description: '보고서·발표·실기 등 수행평가 과정을 스스로 점검하고 보완점을 정리하는 양식입니다.',
+    questions: [
+      {
+        title: '내가 선택한 탐구 주제(또는 과제 방향)와 이를 선정한 이유를 설명해 주세요.',
+        inputType: 'long',
+        required: true,
+        minLength: 40,
+        placeholder: '예) 평소 관심 있던 환경 문제를 데이터로 분석해 보고 싶어서...',
+      },
+      {
+        title: '자료 조사 및 과제 제작 과정에서 가장 공을 들인 부분은 무엇인가요?',
+        inputType: 'long',
+        required: true,
+        minLength: 40,
+        placeholder: '예) 신뢰할 수 있는 통계 자료를 찾고 출처를 정확히 표기하는 데 집중했습니다.',
+      },
+      {
+        title: '완성된 결과물을 스스로 평가할 때 잘된 점과 아쉬운 점을 각각 적어 주세요.',
+        inputType: 'long',
+        required: true,
+        minLength: 40,
+        placeholder: '예) 논리 전개는 깔끔했지만 발표 시간 배분이 다소 아쉬웠습니다.',
+      },
+      {
+        title: '이번 수행평가를 통해 새롭게 알게 된 점이나 성장한 역량을 적어 주세요.',
+        inputType: 'short',
+        required: true,
+        minLength: 25,
+        placeholder: '예) 근거 자료를 비교·검증하는 분석력이 길러졌습니다.',
+      },
+    ],
+  },
+  {
+    id: 'tpl-group-project',
+    name: '모둠 프로젝트 협업 자기평가서',
+    category: '모둠 협업',
+    subject: '프로젝트 수업',
+    description: '모둠 프로젝트에서 맡은 역할, 소통 및 갈등 해결 경험, 협업 역량의 성장을 성찰하는 양식입니다.',
+    questions: [
+      {
+        title: '모둠 프로젝트에서 내가 맡은 역할과 팀에 기여한 구체적인 활동을 적어 주세요.',
+        inputType: 'long',
+        required: true,
+        minLength: 40,
+        placeholder: '예) 자료 조사와 발표 슬라이드 제작을 담당하며 일정을 조율했습니다.',
+      },
+      {
+        title: '모둠원들과 의견을 나누거나 의견 차이를 조율했던 경험을 구체적으로 써 주세요.',
+        inputType: 'long',
+        required: true,
+        minLength: 40,
+        placeholder: '예) 주제 방향을 두고 의견이 갈렸을 때 각자의 장단점을 표로 정리해 합의했습니다.',
+      },
+      {
+        title: '협업 과정에서 내가 잘했던 태도와 다음 프로젝트에서 개선하고 싶은 점은 무엇인가요?',
+        inputType: 'long',
+        required: true,
+        minLength: 35,
+        placeholder: '예) 경청은 잘했지만 마감 기한을 더 여유 있게 잡아야겠다고 느꼈습니다.',
+      },
+      {
+        title: '함께 활동한 모둠원에게 전하고 싶은 감사나 피드백 한마디를 적어 주세요.',
+        inputType: 'short',
+        required: true,
+        minLength: 15,
+        placeholder: '예) 끝까지 포기하지 않고 발표 연습을 함께해 준 모둠원들에게 고맙습니다.',
+      },
+    ],
+  },
+];
